@@ -12,11 +12,12 @@ I'm the founder of **Habex Studios**, based in Austin, Texas.
 | [**Job Quote Calculator**](https://github.com/cleverpup1994-lgtm/job-quote-calculator) | Contractor quoting web app: labor, materials, equipment, contingency, markup, tax and deposit, then print to PDF. Unit-tested math in whole cents. | [Live demo](https://cleverpup1994-lgtm.github.io/job-quote-calculator/?sample) |
 | [**Crew Attendance Tracker**](https://github.com/cleverpup1994-lgtm/crew-attendance-tracker) | Flutter app for clock-in/out, weekly hours, overtime and CSV timesheets. Works offline. | [Download APK](https://github.com/cleverpup1994-lgtm/crew-attendance-tracker/releases/latest) |
 | [**Job Site Crew**](https://github.com/cleverpup1994-lgtm/jobsite-crew-flutter) | Flutter app with login/signup, a searchable crew list, worker details and a REST API with bearer-token auth. | [Download APK](https://github.com/cleverpup1994-lgtm/jobsite-crew-flutter/releases/latest) |
+| [**Resilient API Client**](https://github.com/cleverpup1994-lgtm/resilient-api-client-dotnet) | C# / .NET 8 client for flaky third-party APIs: per-attempt timeouts, retries with backoff, circuit breaker, typed errors. 14 xUnit tests. | [Code + demo](https://github.com/cleverpup1994-lgtm/resilient-api-client-dotnet) |
 
 ### 🧰 What I work with
 
 **Mobile:** Flutter · Dart · Android · Wear OS · Google Play publishing
-**Backend:** Firebase (Auth, Firestore, Cloud Functions) · REST APIs
+**Backend:** Firebase (Auth, Firestore, Cloud Functions) · REST APIs · C# / .NET
 **Web:** HTML · CSS · JavaScript · three.js · GitHub Pages
 **Data:** Google Sheets · Excel · Apps Script · SQL
 **Workflow:** Git · GitHub Actions CI (every project here builds and tests itself) · AI-assisted development with Claude
